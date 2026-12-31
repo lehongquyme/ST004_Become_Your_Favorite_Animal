@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "957395984612",
+    "firebase_url": "https://become-your-favorite-animal-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "become-your-favorite-animal",
+    "storage_bucket": "become-your-favorite-animal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957395984612:android:3c72c01528dbed19774cf1",
+        "android_client_info": {
+          "package_name": "com.tqascend.becomeanimal.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "957395984612-mnhfejef1t8cfvi49k8thk8pmsj6rpf1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tqascend.becomeanimal.app",
+            "certificate_hash": "6a802564d46cd864dc14aa84ed8da1817bcc5731"
+          }
+        },
+        {
+          "client_id": "957395984612-oel45hrevo86ei1od78mnganf42o24tl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHcfdx-M_JZNRrw11Fn1XinCqIg603RGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "957395984612-oel45hrevo86ei1od78mnganf42o24tl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
